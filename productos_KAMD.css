@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    padding-top: 80px; 
+}
+
+.contenedor_KAMD {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.navbar_KAMD {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #0d5a64;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar_KAMD .logo_KAMD {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar_KAMD nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar_KAMD nav a:hover, .navbar_KAMD nav a.activo_KAMD {
+    color: #3498db;
+}
+
+footer {
+    background-color: #0d5a64;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 60px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+footer .redes_KAMD {
+    margin-top: 10px;
+}
+
+footer .redes_KAMD a {
+    color: #a5dbff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+footer .redes_KAMD a:hover {
+    color: #fff;
+}
+
+.catalogo-grid_KAMD {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.tarjeta-producto_KAMD {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.imagen-producto_KAMD {
+    background-color: #e2e8f0;
+    height: 150px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #64748b;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    overflow: hidden; 
+}
+
+.imagen-producto_KAMD img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.tarjeta-producto_KAMD h3 {
+    font-size: 18px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.tarjeta-producto_KAMD .desc_KAMD {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+    height: 40px;
+}
+
+.tarjeta-producto_KAMD .precio_KAMD {
+    font-size: 20px;
+    font-weight: bold;
+    color: #27ae60;
+}
+
+@media (max-width: 768px) {
+    .navbar_KAMD {
+        height: auto;
+        flex-direction: column;
+        padding: 15px;
+    }
+    
+    .navbar_KAMD nav {
+        margin-top: 10px;
+    }
+
+    body {
+        padding-top: 140px;
+        padding-bottom: 140px;
+    }
+}

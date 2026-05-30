@@ -1,0 +1,148 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    padding-top: 80px; 
+}
+
+.contenedor_KAMD {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.navbar_KAMD {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #0d5a64;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar_KAMD .logo_KAMD {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar_KAMD nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar_KAMD nav a:hover, .navbar_KAMD nav a.activo_KAMD {
+    color: #3498db;
+}
+
+.section_KAMD {
+    background-color: #fff;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.section_KAMD h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 5px;
+}
+
+
+.promo-banner_KAMD {
+    background-color: #e74c3c;
+    color: white;
+    padding: 20px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.grid-nuevos_KAMD {
+    display: flex;
+    gap: 20px;
+}
+
+.terjeta-nuevo_KAMD {
+    flex: 1;
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-left: 4px solid #3498db;
+    border-radius: 4px;
+}
+
+.mision-vision_KAMD {
+    display: flex;
+    gap: 30px;
+}
+
+.mision-vision_KAMD .box_KAMD {
+    flex: 1;
+}
+
+footer {
+    background-color: #0d5a64;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 60px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+footer .redes_KAMD {
+    margin-top: 10px;
+}
+
+footer .redes_KAMD a {
+    color: #a5dbff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+footer .redes_KAMD a:hover {
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .navbar_KAMD {
+        height: auto;
+        flex-direction: column;
+        padding: 15px;
+    }
+    
+    .navbar_KAMD nav {
+        margin-top: 10px;
+    }
+
+    body {
+        padding-top: 140px;
+        padding-bottom: 140px;
+    }
+
+    .grid-nuevos_KAMD, .mision-vision_KAMD {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
